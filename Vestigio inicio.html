@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vestigio | Más que café</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="stylesheet" href="Vestigio ccs.css">
+  <script src="Vestigio js.js" defer></script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+
+</head>
+<body>
+
+  <!-- NAVEGACIÓN PRINCIPAL (5 PARTES) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo-wrapper" aria-label="Inicio Vestigio">
+        <!-- Ruta Logo Principal -->
+        <img src="img/vestigio.png" alt="Logotipo Vestigio" class="logo-img">
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#inicio" class="nav-link active" data-section="inicio">Inicio</a>
+        <a href="#trabajo" class="nav-link" data-section="trabajo">Nuestro trabajo</a>
+        <a href="#que-es-vestigio" class="nav-link" data-section="que-es-vestigio">Qué es Vestigio</a>
+        <a href="#galeria" class="nav-link" data-section="galeria">Galería</a>
+        <a href="#productos" class="nav-link" data-section="productos">Productos</a>
+      </nav>
+
+      <!-- Botón de Carrito y Botón Menú Móvil -->
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn" aria-label="Abrir bolsa de café">
+          <span>Bolsa</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. INICIO ================= -->
+    <section id="inicio" class="section hero-section">
+      <svg class="skyline-bg" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 200 H120 L145 90 L170 200 H210 V70 H270 V200 H320 L340 130 L380 130 L400 200 H460 L485 60 L510 200 H580 V110 H640 V200 H690 V40 H750 V200 H810 V95 H880 V200 H940 C940 150 990 150 990 200 H1200" 
+              stroke="#DAC2AF" stroke-width="2" stroke-opacity="0.22"/>
+      </svg>
+
+      <!-- Elementos decorativos dinámicos de fondo -->
+      <div class="decor-container" aria-hidden="true">
+        <div class="decor-item decor-granos-gold anim-float-5 size-md" style="top: 45%; right: 6%; transform: rotate(35deg);" data-speed="16"></div>
+        <div class="decor-item decor-granos anim-float-2 size-xl" style="bottom: 8%; left: -3%; transform: rotate(-20deg);" data-speed="-16"></div>
+        <div class="decor-item decor-leaf anim-float-4 size-lg" style="bottom: 22%; left: 12%; transform: rotate(-45deg);" data-speed="12"></div>
+        <div class="decor-item decor-granos-gold anim-float-6 size-sm" style="top: 16%; left: 3%; transform: rotate(30deg);" data-speed="-10"></div>
+        <div class="decor-item decor-granos anim-float-1 size-md" style="bottom: 4%; right: 32%; transform: rotate(10deg);" data-speed="14"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge-tag">CULTURA CAFETERA • BOGOTÁ Y ORIGEN</span>
+          <h1>No es solo tomar café, es <span class="text-gold">sentir su historia</span>.</h1>
+          <p class="hero-desc">
+            Conectamos las manos campesinas que cultivan nuestras montañas con los espacios urbanos donde compartes momentos reales. Haz una pausa, baja el ritmo y vive el café colombiano desde la raíz.
+          </p>
+          <div class="hero-buttons">
+            <a href="#proceso" class="btn btn-primary">Explorar el viaje del grano</a>
+            <a href="#productos" class="btn btn-outline">Apoyar cultivadores</a>
+          </div>
+        </div>
+
+        <!-- Ilustración / Composición visual estilo grabado -->
+        <div class="hero-visual">
+          <div class="visual-card">
+            <div class="coffee-steam">
+              <span></span><span></span><span></span>
+            </div>
+            <svg viewBox="0 0 240 240" class="hero-illustration">
+              <circle cx="120" cy="120" r="105" fill="#570F21" stroke="#F7A808" stroke-width="1.5" stroke-dasharray="6 6"/>
+              <path d="M65 110 H165 C165 155 145 175 115 175 C85 175 65 155 65 110 Z" fill="#DAC2AF"/>
+              <path d="M165 120 H182 C192 120 195 145 180 150 H160" stroke="#DAC2AF" stroke-width="8" fill="none" stroke-linecap="round"/>
+              <ellipse cx="115" cy="182" rx="68" ry="8" fill="#F7A808"/>
+            </svg>
+            <p class="visual-caption">«Cada taza guarda la memoria de una montaña y el tiempo de quienes la cuidan.»</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. MUESTRA DINÁMICA DE VIDEOS (NUESTRO TRABAJO) ================= -->
+    <section id="trabajo" class="section section-wine">
+      <div class="decor-container" aria-hidden="true">
+        <div class="decor-item decor-granos anim-float-1 size-xl" style="top: 4%; right: -3%; transform: rotate(-25deg);" data-speed="-16"></div>
+        <div class="decor-item decor-leaf anim-float-3 size-lg" style="top: 18%; left: -2%; transform: rotate(35deg);" data-speed="14"></div>
+        <div class="decor-item decor-granos-gold anim-float-5 size-lg" style="top: 46%; right: 4%; transform: rotate(20deg);" data-speed="-12"></div>
+        <div class="decor-item decor-granos anim-float-2 size-md" style="bottom: 18%; left: 2%; transform: rotate(-30deg);" data-speed="15"></div>
+        <div class="decor-item decor-granos-gold anim-float-6 size-xl" style="bottom: 4%; right: 8%; transform: rotate(15deg);" data-speed="18"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">REGISTRO AUDIOVISUAL • NUESTRO TRABAJO</span>
+          <h2>El trabajo detrás de cada taza</h2>
+          <p class="section-subtitle text-light">
+            Mira de cerca cómo articulamos el trabajo de las familias caficultoras en origen con la tostión y experiencias comunitarias en Bogotá.
+          </p>
+        </div>
+
+        <div class="videos-dynamic-grid">
+          <!-- Video 1: Origen y Cosecha -->
+          <article class="video-showcase-card">
+            <div class="video-media-wrapper">
+              <video class="work-video" id="video-trabajo-0" controls muted playsinline preload="metadata">
+                <source src="video/Spot.mp4" type="video/mp4">
+                Tu navegador no soporta reproducción de video.
+              </video>
+              <button type="button" class="video-audio-toggle" data-video="video-trabajo-0" aria-label="Activar o silenciar audio">
+                 Activar audio
+              </button>
+            </div>
+            <div class="video-content-panel">
+              <span class="video-step-tag">SPOT-TEASER</span>
+              <h3>ANTES DEL PRIMER SORBO</h3>
+              <p class="video-summary">
+                Documentamos el ritual silencioso y el esfuerzo honesto que ocurren mucho antes de servir una taza: el trabajo diario de quienes sostienen nuestra tierra.
+              </p>
+              <div class="video-highlights">
+                <div class="highlight-item">
+                  <strong>Vestigio</strong>
+                </div>
+                <div class="highlight-item">
+                  <strong>Rocket Media</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Video 2: Tostión y Espacios Urbanos -->
+          <article class="video-showcase-card">
+            <div class="video-media-wrapper">
+              <video class="work-video" id="video-trabajo-1" controls muted playsinline preload="metadata">
+                <source src="video/LoQueNoVes.mp4" type="video/mp4">
+                Tu navegador no soporta reproducción de video.
+              </video>
+              <button type="button" class="video-audio-toggle" data-video="video-trabajo-1" aria-label="Activar o silenciar audio">
+                Activar audio
+              </button>
+            </div>
+            <div class="video-content-panel">
+              <span class="video-step-tag">AUDIOVISUAL</span>
+              <h3>LO QUE NO VES</h3>
+              <p class="video-summary">
+                Retratamos el esfuerzo de una familia caficultora por hacer visible su oficio, demostrando que detrás de cada cosecha hay herencia, paciencia y dignidad campesina.              </p>
+              <div class="video-highlights">
+                <div class="highlight-item">
+                  <strong>Vestigio</strong>
+                </div>
+                <div class="highlight-item">
+                  <strong>Rocket Media</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. QUÉ ES VESTIGIO + PROCESO + PREPARACIÓN ================= -->
+    <section id="que-es-vestigio" class="section section-cream">
+      <div class="decor-container" aria-hidden="true">
+        <div class="decor-item decor-granos-dark anim-float-2 size-lg" style="top: 4%; left: -2%; transform: rotate(25deg);" data-speed="15"></div>
+        <div class="decor-item decor-leaf anim-float-1 size-lg" style="top: 22%; right: -2%; transform: rotate(45deg);" data-speed="-16"></div>
+        <div class="decor-item decor-granos-gold anim-float-5 size-md" style="top: 42%; left: 3%; transform: rotate(-15deg);" data-speed="12"></div>
+        <div class="decor-item decor-granos-dark anim-float-6 size-xl" style="top: 58%; right: 1%; transform: rotate(18deg);" data-speed="-14"></div>
+        <div class="decor-item decor-leaf anim-float-3 size-md" style="bottom: 18%; left: 1%; transform: rotate(-35deg);" data-speed="10"></div>
+        <div class="decor-item decor-granos-gold anim-float-4 size-lg" style="bottom: 4%; right: 4%; transform: rotate(-25deg);" data-speed="-18"></div>
+        <div class="decor-item decor-granos-dark anim-float-1 size-sm" style="bottom: 8%; left: 6%; transform: rotate(40deg);" data-speed="12"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">FUNDAMENTACIÓN DE LA MARCA</span>
+          <h2>¿Qué es Vestigio?</h2>
+          <p class="section-subtitle">
+            Nacemos para visibilizar el conocimiento y la tradición de las comunidades rurales, acercando a los jóvenes de la ciudad a una cultura cafetera consciente, sin afanes y llena de identidad.
+          </p>
+        </div>
+
+        <!-- SECCIÓN INTERACTIVA: DEL GRANO A LA TAZA -->
+        <div id="proceso" class="process-box">
+          <div class="process-header">
+            <h3>El viaje del café: de la semilla a tu taza</h3>
+            <p>Haz clic en cada etapa para descubrir cómo se transforma el grano</p>
+          </div>
+
+          <!-- Botones de pasos -->
+          <div class="process-steps-nav" id="process-nav">
+            <button class="step-btn active" data-step="0">
+              <span class="step-num">01</span>
+              <span class="step-label">Siembra</span>
+            </button>
+            <button class="step-btn" data-step="1">
+              <span class="step-num">02</span>
+              <span class="step-label">Cosecha</span>
+            </button>
+            <button class="step-btn" data-step="2">
+              <span class="step-num">03</span>
+              <span class="step-label">Beneficio</span>
+            </button>
+            <button class="step-btn" data-step="3">
+              <span class="step-num">04</span>
+              <span class="step-label">Tostión</span>
+            </button>
+            <button class="step-btn" data-step="4">
+              <span class="step-num">05</span>
+              <span class="step-label">En tu taza</span>
+            </button>
+          </div>
+
+          <!-- Barra de progreso animada -->
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+
+          <!-- Panel dinámico (Rutas de las 5 imágenes directamente en HTML) -->
+          <div class="process-display" id="process-display">
+            <div class="process-anim-stage" id="process-visual">
+              <!-- Imagen Etapa 01: Siembra -->
+              <img src="img/proceso-siembra.jpg" alt="La Siembra y el Germinador" class="process-stage-img active" data-step="0">
+              <!-- Imagen Etapa 02: Cosecha -->
+              <img src="img/proceso-cosecha.jpg" alt="Cosecha Manual Grano a Grano" class="process-stage-img" data-step="1">
+              <!-- Imagen Etapa 03: Beneficio -->
+              <img src="img/proceso-secado.jpg" alt="Beneficio y Secado al Sol" class="process-stage-img" data-step="2">
+              <!-- Imagen Etapa 04: Tostión -->
+              <img src="img/proceso-tostion.jpg" alt="Tostión Artesanal" class="process-stage-img" data-step="3">
+              <!-- Imagen Etapa 05: En tu taza -->
+              <img src="img/proceso-taza.jpg" alt="Molienda, Extracción y Encuentro" class="process-stage-img" data-step="4">
+            </div>
+
+            <div class="process-info">
+              <span class="process-badge" id="step-badge">ETAPA 01 • ORIGEN</span>
+              <h4 id="step-title">La Siembra y el Germinador</h4>
+              <p id="step-desc">
+                Todo empieza en las montañas colombianas. Se seleccionan semillas sanas que germinan bajo sombra controlada, absorbiendo los nutrientes de suelos volcánicos y el clima de nuestros pisos térmicos.
+              </p>
+              <div class="step-sensory">
+                <strong>Dato de cultura:</strong> <span id="step-fact">Un cafeto tarda cerca de 3 años en dar su primera cosecha comercial.</span>
+              </div>
+              <div class="process-controls">
+                <button class="btn-small" id="prev-step">← Anterior</button>
+                <button class="btn-small btn-gold" id="next-step">Siguiente etapa →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- GUÍA INTERACTIVA: TIPOS DE PREPARACIÓN -->
+        <div id="como-se-prepara" class="brew-guide-box">
+          <div class="decor-container" aria-hidden="true">
+            <div class="decor-item decor-granos-gold anim-float-2 size-md" style="top: -20px; right: 2%; opacity: 0.18;" data-speed="8"></div>
+            <div class="decor-item decor-granos anim-float-5 size-sm" style="bottom: -15px; left: 1%; opacity: 0.16;" data-speed="-10"></div>
+          </div>
+          <div class="brew-guide-header">
+            <h3>Tipos de preparación</h3>
+            <p>Selecciona un método para conocer qué es y cómo se prepara cada bebida.</p>
+          </div>
+
+          <!-- Selector interactivo de métodos -->
+          <div class="brew-methods-nav" id="brew-nav">
+            <button class="brew-method-chip active" data-method="presurizado">
+              <span>💨 Presurizado</span>
+            </button>
+            <button class="brew-method-chip" data-method="infusion">
+              <span>🫖 Infusión</span>
+            </button>
+            <button class="brew-method-chip" data-method="ebullicion">
+              <span>🔥 Ebullición</span>
+            </button>
+            <button class="brew-method-chip" data-method="filtracion">
+              <span>💧 Filtración o goteo</span>
+            </button>
+          </div>
+
+          <!-- Tarjeta dinámica de preparación (Rutas de las 4 imágenes directamente en HTML) -->
+          <div class="brew-display-card" id="brew-display-card">
+            <div class="brew-visual-stage">
+              <div id="brew-visual" class="brew-img-frame">
+                <!-- Imagen Preparación 1: Presurizado -->
+                <img src="img/presurizado.png" alt="Preparación método presurizado" class="brew-stage-img active" data-method="presurizado">
+                <!-- Imagen Preparación 2: Infusión -->
+                <img src="img/infusion.jpg" alt="Preparación en prensa francesa por infusión" class="brew-stage-img" data-method="infusion">
+                <!-- Imagen Preparación 3: Ebullición -->
+                <img src="img/Ebullicion.png" alt="Preparación tradicional por ebullición" class="brew-stage-img" data-method="ebullicion">
+                <!-- Imagen Preparación 4: Filtración o goteo -->
+                <img src="img/Filtado goteo.jpg" alt="Preparación por filtración o goteo" class="brew-stage-img" data-method="filtracion">
+              </div>
+              <span class="brew-sensory-note" id="brew-profile">«Cuerpo concentrado, crema avellanada y notas a cacao oscuro»</span>
+            </div>
+
+            <div class="brew-info-panel">
+              <span class="brew-tagline" id="brew-tagline">EXTRACCIÓN POR PRESIÓN</span>
+              <h4 id="brew-name">Método Presurizado (Espresso / Moka Italiana)</h4>
+
+              <div class="brew-detail-block">
+                <span class="brew-detail-label">¿Qué es?</span>
+                <p id="brew-what">
+                  Es un método de extracción rápida donde el agua caliente atraviesa una pastilla compacta de café finamente molido gracias a la presión del vapor o de una bomba mecánica.
+                </p>
+              </div>
+
+              <div class="brew-detail-block">
+                <span class="brew-detail-label">¿Cómo es?</span>
+                <p id="brew-how">
+                  Se prepara en 25 a 30 segundos usando molienda fina nivelada. Da como resultado una taza corta, intensa y aromática, coronada por una crema densa de color avellana.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. NOSOTROS ================= -->
+    <section id="nosotros" class="section section-wine">
+      <div class="decor-container" aria-hidden="true">
+        <div class="decor-item decor-granos anim-float-1 size-xl" style="top: 4%; right: -3%; transform: rotate(-25deg);" data-speed="-16"></div>
+        <div class="decor-item decor-leaf anim-float-3 size-lg" style="top: 18%; left: -2%; transform: rotate(35deg);" data-speed="14"></div>
+        <div class="decor-item decor-granos-gold anim-float-5 size-lg" style="top: 36%; right: 4%; transform: rotate(20deg);" data-speed="-12"></div>
+        <div class="decor-item decor-granos anim-float-2 size-md" style="top: 55%; left: 2%; transform: rotate(-30deg);" data-speed="15"></div>
+        <div class="decor-item decor-leaf anim-float-4 size-md" style="bottom: 25%; right: 3%; transform: rotate(-15deg);" data-speed="-14"></div>
+        <div class="decor-item decor-granos-gold anim-float-6 size-xl" style="bottom: 5%; left: -1%; transform: rotate(15deg);" data-speed="18"></div>
+        <div class="decor-item decor-granos anim-float-3 size-md" style="bottom: 2%; right: 18%; transform: rotate(-40deg);" data-speed="-10"></div>
+      </div>
+
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="eyebrow text-gold">NUESTRA ESENCIA</span>
+          <h2>Un puente entre el campo y lo urbano</h2>
+          <p>
+            En un mundo acelerado, tomar café se volvió algo automático. En <strong>Vestigio</strong> creemos lo contrario: el café es la excusa perfecta para desconectarse de las pantallas, sentarse con amigos y valorar el trabajo detrás de cada sorbo.
+          </p>
+          <div class="pillars-grid">
+            <div class="pillar-item">
+              <h4>Respeto al origen</h4>
+              <p>Damos nombre y rostro a las familias caficultoras que hacen posible cada cosecha.</p>
+            </div>
+            <div class="pillar-item">
+              <h4>Encuentro joven</h4>
+              <p>Creamos espacios y narrativas cercanas para que una nueva generación ame el café de especialidad.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-quote-card">
+          <div class="quote-mark">“</div>
+          <p>
+            Queremos que cuando sostengas una taza en Bogotá, sientas el aroma de la finca, el esfuerzo de la recolección manual y la calma de compartir con quienes más quieres.
+          </p>
+          <span class="quote-author">—Vestigio</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4.1. EQUIPO VESTIGIO (6 INTEGRANTES - IMÁGENES SEPARADAS) ================= -->
+    <section id="equipo" class="section section-cream">
+      <div class="decor-container" aria-hidden="true">
+        <div class="decor-item decor-granos-dark anim-float-1 size-lg" style="top: 5%; left: -2%; transform: rotate(22deg);" data-speed="14"></div>
+        <div class="decor-item decor-leaf anim-float-3 size-md" style="top: 24%; right: -1%; transform: rotate(-35deg);" data-speed="-12"></div>
+        <div class="decor-item decor-granos-gold anim-float-5 size-md" style="bottom: 20%; left: 2%; transform: rotate(15deg);" data-speed="12"></div>
+        <div class="decor-item decor-granos-dark anim-float-2 size-lg" style="bottom: 4%; right: -2%; transform: rotate(-20deg);" data-speed="-15"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">NUESTRO EQUIPO</span>
+          <h2>Las manos detrás de Vestigio</h2>
+          <p class="section-subtitle">
+            Seis miradas unidas por la cultura cafetera, el diseño y el respeto por nuestras raíces.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <!-- Integrante 1: Karol -->
+          <article class="team-card">
+            <div class="team-photo-box">
+              <!-- Decoración borde superior izquierdo Karol -->
+              <img src="img/hoja_opt.png" alt="" class="frame-decor frame-decor-tl" aria-hidden="true">
+              <!-- Decoración borde inferior derecho Karol -->
+              <img src="img/Grano de cafe.png" alt="" class="frame-decor frame-decor-br" aria-hidden="true">
+
+              <div class="team-photo-inner">
+                <!-- Foto Karol -->
+                <img src="img/Karol.JPG" alt="Karol - Equipo Vestigio" class="team-photo" loading="lazy">
+              </div>
+            </div>
+            <div class="team-member-info">
+              <h3>Karol</h3>
+              <span class="team-role">Equipo Vestigio</span>
+            </div>
+          </article>
+
+          <!-- Integrante 2: Martin -->
+          <article class="team-card">
+            <div class="team-photo-box">
+              <!-- Decoración borde superior izquierdo Martin -->
+              <img src="img/hoja_opt.png" alt="" class="frame-decor frame-decor-tl" aria-hidden="true">
+              <!-- Decoración borde inferior derecho Martin -->
+              <img src="img/Grano de cafe.png" alt="" class="frame-decor frame-decor-br" aria-hidden="true">
+
+              <div class="team-photo-inner">
+                <!-- Foto Martin -->
+                <img src="img/Martin.JPG" alt="Martin - Equipo Vestigio" class="team-photo" loading="lazy">
+              </div>
+            </div>
+            <div class="team-member-info">
+              <h3>Martin</h3>
+              <span class="team-role">Equipo Vestigio</span>
+            </div>
+          </article>
+
+          <!-- Integrante 3: Laura -->
+          <article class="team-card">
+            <div class="team-photo-box">
+              <!-- Decoración borde superior izquierdo -->
+              <img src="img/hoja_opt.png" alt="" class="frame-decor frame-decor-tl" aria-hidden="true">
+              <!-- Decoración borde inferior derecho  -->
+              <img src="img/Grano de cafe.png" alt="" class="frame-decor frame-decor-br" aria-hidden="true">
+
+              <div class="team-photo-inner">
+                <!-- Foto Laura -->
+                <img src="img/Laura.JPG" alt="Laura - Equipo Vestigio" class="team-photo" loading="lazy">
+              </div>
+            </div>
+            <div class="team-member-info">
+              <h3>Laura</h3>
+              <span class="team-role">Equipo Vestigio</span>
+            </div>
+          </article>
+
+          <!-- Integrante 4: Yullianna -->
+          <article class="team-card">
+            <div class="team-photo-box">
+              <!-- Decoración borde superior izquierdo Yullianna -->
+              <img src="img/hoja_opt.png" alt="" class="frame-decor frame-decor-tl" aria-hidden="true">
+              <!-- Decoración borde inferior derecho Yullianna -->
+              <img src="img/Grano de cafe.png" alt="" class="frame-decor frame-decor-br" aria-hidden="true">
+
+              <div class="team-photo-inner">
+                <!-- Foto Yullianna -->
+                <img src="img/Yullianna.JPG" alt="Yullianna - Equipo Vestigio" class="team-photo" loading="lazy">
+              </div>
+            </div>
+            <div class="team-member-info">
+              <h3>Yullianna</h3>
+              <span class="team-role">Equipo Vestigio</span>
+            </div>
+          </article>
+
+          <!-- Integrante 5: Juan -->
+          <article class="team-card">
+            <div class="team-photo-box">
+              <!-- Decoración borde superior izquierdo Juan -->
+              <img src="img/hoja_opt.png" alt="" class="frame-decor frame-decor-tl" aria-hidden="true">
+              <!-- Decoración borde inferior derecho Juan -->
+              <img src="img/Grano de cafe.png" alt="" class="frame-decor frame-decor-br" aria-hidden="true">
+
+              <div class="team-photo-inner">
+                <!-- Foto Juan -->
+                <img src="img/Juan.JPG" alt="Juan - Equipo Vestigio" class="team-photo" loading="lazy">
+              </div>
+            </div>
+            <div class="team-member-info">
+              <h3>Juan</h3>
+              <span class="team-role">Equipo Vestigio</span>
+            </div>
+          </article>
+
+          <!-- Integrante 6: Stefania -->
+          <article class="team-card">
+            <div class="team-photo-box">
+              <!-- Decoración borde superior izquierdo -->
+              <img src="img/hoja_opt.png" alt="" class="frame-decor frame-decor-tl" aria-hidden="true">
+              <!-- Decoración borde inferior derecho -->
+              <img src="img/Grano de cafe.png" alt="" class="frame-decor frame-decor-br" aria-hidden="true">
+
+              <div class="team-photo-inner">
+                <!-- Foto Stefania -->
+                <img src="img/Stefania.JPG" alt="Stefania - Equipo Vestigio" class="team-photo" loading="lazy">
+              </div>
+            </div>
+            <div class="team-member-info">
+              <h3>Stefania</h3>
+              <span class="team-role">Equipo Vestigio</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. GALERÍA VISUAL (FILAS Y COLUMNAS - SOLO IMÁGENES) ================= -->
+    <section id="galeria" class="section section-dark">
+      <div class="decor-container" aria-hidden="true">
+        <div class="decor-item decor-granos-gold anim-float-2 size-lg" style="top: 6%; left: -2%; transform: rotate(20deg);" data-speed="12"></div>
+        <div class="decor-item decor-leaf anim-float-4 size-md" style="top: 30%; right: -1%; transform: rotate(-30deg);" data-speed="-14"></div>
+        <div class="decor-item decor-granos anim-float-5 size-lg" style="bottom: 8%; right: 3%; transform: rotate(15deg);" data-speed="15"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow text-gold">MEMORIA VISUAL</span>
+          <h2>Instantes del origen a la taza</h2>
+          <p class="section-subtitle text-light">
+            Un recorrido fotográfico de nuestro trabajo.
+          </p>
+        </div>
+
+        <div class="gallery-bento-grid">
+          <!-- Foto Galería 01 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 1.JPG" alt="Galería Vestigio 1" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 02 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 2.JPG" alt="Galería Vestigio 2" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 03 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 3.JPG" alt="Galería Vestigio 3" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 04 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 4.JPG" alt="Galería Vestigio 4" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 05 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 5.JPG" alt="Galería Vestigio 5" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 06 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 6.JPG" alt="Galería Vestigio 6" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 07 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 7.JPG" alt="Galería Vestigio 7" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 08 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 8.JPG" alt="Galería Vestigio 8" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 09 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 9.JPG" alt="Galería Vestigio 9" loading="lazy">
+          </figure>
+
+          <!-- Foto Galería 10 -->
+          <figure class="gallery-card">
+            <img src="img/IMG 10.JPG" alt="Galería Vestigio 10" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. LUGARES (EXPERIENCIAS Y CAFETERÍAS) ================= -->
+    <section id="lugares" class="section section-cream">
+      <div class="decor-container" aria-hidden="true">
+        <div class="decor-item decor-granos-dark anim-float-1 size-lg" style="top: 4%; right: -2%; transform: rotate(20deg);" data-speed="15"></div>
+        <div class="decor-item decor-leaf anim-float-2 size-md" style="top: 28%; left: -1%; transform: rotate(-40deg);" data-speed="-12"></div>
+        <div class="decor-item decor-granos-gold anim-float-5 size-md" style="top: 55%; right: 4%; transform: rotate(-15deg);" data-speed="14"></div>
+        <div class="decor-item decor-granos-dark anim-float-6 size-xl" style="bottom: 5%; left: -2%; transform: rotate(35deg);" data-speed="-16"></div>
+        <div class="decor-item decor-leaf anim-float-4 size-lg" style="bottom: 2%; right: 18%; transform: rotate(25deg);" data-speed="10"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">RUTA CAFETERA</span>
+          <h2>Lugares para vivir el café</h2>
+          <p class="section-subtitle">
+            Cafeterías y barras de especialidad en Bogotá donde preparan métodos filtrados frente a ti, usan grano de cultivadores colombianos y el ambiente invita a conversar sin prisa.
+          </p>
+        </div>
+
+        <!-- Filtros por ambiente -->
+        <div class="filter-bar" id="places-filter">
+          <button class="filter-chip active" data-filter="todos">Todos los espacios</button>
+          <button class="filter-chip" data-filter="metodos">Barra de métodos</button>
+          <button class="filter-chip" data-filter="parchar">Para parchar con amigos</button>
+          <button class="filter-chip" data-filter="tostaduria">Tostaduría en vivo</button>
+        </div>
+
+        <!-- Cuadrícula de lugares -->
+        <div class="cards-grid" id="places-grid">
+          <article class="place-card" data-category="metodos tostaduria parchar ">
+            <div class="card-top-tag">Calle 24 A # 57 – 60 Grand Hyatt Bogotá</div>
+            <h3>ALDEANA Market</h3>
+            <p>Café y pastelería artesanal en el Grand Hyatt. Un rincón tranquilo y acogedor para charlar sin afán con amigos alrededor de café de origen colombiano y repostería de autor.</p>
+            <ul class="place-details">
+              <li><strong>Experiencia:</strong>Encuentros acogedores con café artesanal.</li>
+            </ul>
+          </article>
+
+          <article class="place-card" data-category="parchar ">
+            <div class="card-top-tag">CALLE 16 #7-76</div>
+            <h3>arte y pasión cafe</h3>
+            <p>Cafetería de especialidad y escuela de barismo en torno al café 100 % colombiano. Disfruta preparaciones artesanales en vivo, catas guiadas, maridajes y cursos de formación.</p>
+            <ul class="place-details">
+              <li><strong>Experiencia:</strong> Barismo experto frente a ti.</li>
+            </ul>
+          </article>
+
+          <article class="place-card" data-category="tostaduria">
+            <div class="card-top-tag">Carrera 13 # 79-11</div>
+            <h3>Café rebelión La Estación del Grano</h3>
+            <p>Café de especialidad en Chapinero que fusiona bebidas de autor y matcha con música, arte, talleres y café para llevar a casa.</p>
+            <ul class="place-details">
+              <li><strong>Experiencia:</strong> Ritmo, arte y café artesanal.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. PRODUCTOS (CULTIVADORES INDEPENDIENTES) ================= -->
+    <section id="productos" class="section section-dark">
+      <div class="decor-container" aria-hidden="true">
+        <div class="decor-item decor-granos anim-float-3 size-xl" style="top: 5%; left: -2%; transform: rotate(-15deg);" data-speed="-16"></div>
+        <div class="decor-item decor-leaf anim-float-1 size-lg" style="top: 14%; right: 2%; transform: rotate(30deg);" data-speed="15"></div>
+        <div class="decor-item decor-granos-gold anim-float-5 size-md" style="top: 45%; right: -1%; transform: rotate(25deg);" data-speed="-12"></div>
+        <div class="decor-item decor-granos anim-float-2 size-lg" style="bottom: 14%; left: 8%; transform: rotate(-35deg);" data-speed="14"></div>
+        <div class="decor-item decor-leaf anim-float-4 size-md" style="bottom: 22%; left: -1%; transform: rotate(-15deg);" data-speed="-10"></div>
+        <div class="decor-item decor-granos-gold anim-float-6 size-xl" style="bottom: 4%; right: -3%; transform: rotate(18deg);" data-speed="18"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow text-gold">TIENDA DE ORIGEN</span>
+          <h2>Café de cultivadores independientes</h2>
+          <p class="section-subtitle text-light">
+            Cada bolsa que llevas apoya directamente a pequeños productores y marcas independientes colombianas. Sin intermediarios injustos.
+          </p>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+          <!-- Producto 1 -->
+          <article class="product-card">
+            <div class="product-badge">Finca El Mirador • Huila</div>
+            <div class="product-art">
+              <div class="coffee-bag">
+                <span>VESTIGIO</span>
+                <small></small>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Don William</h3>
+              <p class="product-notes">Notas a panela orgánica, mandarina dulce y cacao suave. Altura: 1.780 m.s.n.m.</p>
+              <div class="product-footer">
+                <span class="price">$24.000 COP</span>
+                <button class="btn btn-gold add-to-cart" data-id="1" data-name="Café Don Julio Vargas (Huila)" data-price="38000">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 2 -->
+          <article class="product-card">
+            <div class="product-badge">Colectivo Mujeres Cafeteras • Nariño</div>
+            <div class="product-art">
+              <div class="coffee-bag bag-wine">
+                <span>VESTIGIO</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Asociación Flor de Cafés</h3>
+              <p class="product-notes">Notas a frutos rojos, miel de abejas y aroma floral intenso. Altura: 1.950 m.s.n.m.</p>
+              <div class="product-footer">
+                <span class="price">$42.000 COP</span>
+                <button class="btn btn-gold add-to-cart" data-id="2" data-name="Flor de Café (Nariño)" data-price="42000">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 3 -->
+          <article class="product-card">
+            <div class="product-badge">Tostadores Independientes • Tolima</div>
+            <div class="product-art">
+              <div class="coffee-bag bag-gold">
+                <span>VESTIGIO</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Montaña Viva</h3>
+              <p class="product-notes">Secado al sol en camas africanas. Notas a durazno, chocolate oscuro y cuerpo sedoso.</p>
+              <div class="product-footer">
+                <span class="price">$45.000 COP</span>
+                <button class="btn btn-gold add-to-cart" data-id="3" data-name="Montaña Viva (Tolima)" data-price="45000">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="decor-container" aria-hidden="true">
+      <div class="decor-item decor-granos anim-float-1 size-lg" style="top: -20px; left: 4%; opacity: 0.12;" data-speed="10"></div>
+      <div class="decor-item decor-leaf anim-float-3 size-lg" style="bottom: -15px; right: 2%; opacity: 0.12;" data-speed="-12"></div>
+      <div class="decor-item decor-granos-gold anim-float-5 size-md" style="bottom: 10px; left: 35%; opacity: 0.10;" data-speed="8"></div>
+    </div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <!-- Ruta Logo Pie de Página -->
+          <img src="img/vestigio.png" alt="Logotipo Vestigio" class="logo-img footer-logo">
+          <p>
+            Conectamos las manos campesinas con los espacios donde compartes momentos reales.
+          </p>
+          <div class="origin-seal">
+            <span>🇨🇴</span>
+            <span>Tostión Artesanal</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#trabajo">Nuestro trabajo</a></li>
+            <li><a href="#que-es-vestigio">Qué es Vestigio</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#productos">Productos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-socials">
+          <h4>Síguenos en Redes</h4>
+          <p>
+            Únete a la conversación, conoce a nuestros caficultores aliados y descubre nuevos métodos de preparación.
+          </p>
+          <div class="social-icons-grid">
+            <a href="https://www.instagram.com/vestigio.oficialll?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Visitar Instagram de Vestigio">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              <span>Instagram</span>
+            </a>
+
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Visitar TikTok de Vestigio">
+              <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.24 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 <strong>Vestigio</strong> — Todos los derechos reservados. Café consciente y memoria urbana.
+        </div>
+        <div>
+          Bogotá, Colombia • Hecho con respeto por las manos campesinas de nuestra tierra.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX DE GALERÍA (SOLO IMAGEN) ================= -->
+  <div class="lightbox-modal" id="gallery-lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar imagen">✕</button>
+      <img src="" alt="" id="lightbox-img">
+    </div>
+  </div>
+
+  <!-- ================= PANEL LATERAL DEL CARRITO ================= -->
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Tu Bolsa de Café</h3>
+      <button class="close-cart" id="close-cart-btn">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="empty-msg">Aún no has elegido ningún café de origen.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total estimado:</span>
+        <strong id="cart-total">$0 COP</strong>
+      </div>
+      <button class="btn btn-primary full-width" id="checkout-btn">Finalizar pedido</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+</body>
+</html>
